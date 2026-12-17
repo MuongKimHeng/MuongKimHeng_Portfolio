@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muong KimHeng | Software Development Student</title>
+  <meta name="description" content="Portfolio of Muong KimHeng, a Software Development student in Cambodia.">
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="bar">
+    <nav class="wrap">
+      <a class="brand" href="#home" data-text="name">Portfolio</a>
+      <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+      <div id="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="theme"></button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div>
+        <h1 data-text="name"></h1>
+        <p class="role" data-text="title"></p>
+        <p data-text="intro"></p>
+        <p data-text="location" class="muted"></p>
+        <div class="actions">
+          <a id="cv" class="btn">Download CV</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+        <p id="note" role="status"></p>
+      </div>
+      <img id="photo" alt="">
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <div>
+        <div id="aboutText"></div>
+        <h3>Career goals</h3>
+        <ul id="goals"></ul>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <div id="skillList"></div>
+    </section>
+    <section id="projects">
+      <h2>My projects</h2>
+      <div>
+        <h3>Completed</h3>
+        <div id="done" class="grid"></div>
+        <h3>Upcoming</h3>
+        <div id="next" class="grid"></div>
+      </div>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div id="eduList"></div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p class="big" data-text="contactText"></p><a id="email" class="btn"></a>
+        <p class="social"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span id="copy"></span><span class="social"></span></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
